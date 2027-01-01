@@ -1,76 +1,81 @@
-# 数学一修炼手册
+# 数学修炼手册 · The Illustrated Mathematics Handbook
 
-**The Illustrated Handbook of Mathematics I**  ·  [中文](#内容概览)  ·  [English](#english)
+[中文介绍](#中文版) · [English](#english) · [编译说明 / Build](#build) · [反馈 / Issues](https://github.com/ModricLee/calculus-linalg-probstat-handbook/issues)
 
-目前可下载《数学一修炼手册》中文版。数学二、数学三和英文综合版均在计划中。<br>
-*Mathematics I* is available in Chinese. Plans include two more Chinese volumes (*Mathematics II* and *Mathematics III*) and one English volume covering all three syllabi.
+数学一、数学二、数学三各有独立的中文教材。英文综合版合并三个考试类别的内容，按学科编排。四版均提供 PDF 与可编辑的 LaTeX 源稿。
 
-| 下载 · Downloads | 内容 · Contents | 大小 · Size |
-| --- | --- | ---: |
-| [数学一修炼手册.pdf](./数学一修炼手册.pdf?raw=true) | 中文全书，共 1,211 页 · Complete Chinese edition, 1,211 pages | 22.3 MB |
-| [LaTeX源稿.zip](./LaTeX源稿.zip?raw=true) | 正文、封面、矢量插图与绘图脚本 · LaTeX source, cover, vector figures and plotting scripts | 27.2 MB |
+Three Chinese handbooks follow the Mathematics I, II and III syllabi for China’s postgraduate entrance examination. The English edition brings the three syllabi together in one volume organized by subject. Each edition includes a PDF and editable LaTeX source.
 
-## 内容概览
+## 下载 · Downloads
 
-《数学一修炼手册》面向自学考研数学一的读者。全书共 **20 章、121 节**，包含 **488 个知识要点、818 道例题和 378 幅正文矢量插图**。其中 147 道例题给出了多种解法。
+| 版本 · Edition | 全书 · PDF | 源稿 · LaTeX | 单页图表 · Chart |
+| --- | --- | --- | --- |
+| 数学一 · Mathematics I | [1,222 页 · 22.3 MB][p1] | [27.2 MB][s1] | [多重积分 · A.17][a1] |
+| 数学二 · Mathematics II | [667 页 · 15.6 MB][p2] | [22.2 MB][s2] | [二重积分 · A.13][a2] |
+| 数学三 · Mathematics III | [945 页 · 18.4 MB][p3] | [24.1 MB][s3] | [二重积分 · A.16][a3] |
+| 英文综合版 · English | [183 pages · 11.4 MB][pe] | [12.2 MB][se] | — |
 
-| 章节 | 主要内容 | 图解选读 |
-| --- | --- | --- |
-| 高等数学（第 1–9 章） | 函数、极限与连续，一元函数微积分，多元函数微分学，常微分方程，二重积分，无穷级数，空间解析几何，多元积分与场论 | 图 6.7　同一个积分区域，为什么换个方向切片就要分段？ |
-| 线性代数（第 10–12 章） | 行列式与矩阵，向量与线性方程组，特征值与二次型 | 图 11.13　为什么投影点唯一，最小二乘解却可能有无穷多个？ |
-| 概率论与数理统计（第 13–20 章） | 随机事件与概率，一维与多维随机变量及其分布，数字特征，大数定律与中心极限定理，数理统计的基本概念，参数估计，假设检验 | 图 20.1　固定拒绝域后，怎样从两条密度曲线下的面积读出两类错误的概率？ |
+若直连无法打开，也可在[仓库文件列表](https://github.com/ModricLee/calculus-linalg-probstat-handbook/tree/main)中点开所需的 PDF 或 ZIP，选择 **Download raw file**。<br>
+If a direct download fails, open the PDF or ZIP in the [repository file list](https://github.com/ModricLee/calculus-linalg-probstat-handbook/tree/main) and select **Download raw file**.
 
-**阅读与查阅**　点击知识点标题可跳到对应的第一道例题，点击例号可返回知识点。页眉左侧回到章首，右侧回到目录。全书有 3,853 个内部链接。
+## 中文版
 
-**附录 A**　共 17 张速查表。表 A.17《多重积分常见区域与曲面》在一页内并列展示 25 幅图及相应方程或不等式。翻至书内第 1,201 页（PDF 第 1,210 页），点击图名即可查阅相关讲解或例题。
+| 教材 | 章 / 节 | 知识要点 | 例题 | 一题多解 | 正文矢量图 | 速查表 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [数学一修炼手册][p1] | 20 / 121 | 488 | 818 | 147 | 378 | 17 |
+| [数学二修炼手册][p2] | 9 / 61 | 245 | 422 | 67 | 198 | 13 |
+| [数学三修炼手册][p3] | 17 / 97 | 383 | 632 | 100 | 272 | 16 |
 
-## 后续版本计划
+**数学一**　高等数学、线性代数、概率论与数理统计。第 1–9 章从函数与极限讲到多元积分与场论，第 10–12 章讨论矩阵、线性方程组、特征值与二次型，第 13–20 章从随机事件讲到参数估计与假设检验。
 
-| 版本 | 编写计划 |
-| --- | --- |
-| 《数学二修炼手册》 | 围绕高等数学与线性代数展开。通过切线、面积、截面和空间变换等图形，讲解一元微积分、多元函数微分学、二重积分、常微分方程及矩阵与方程组。 |
-| 《数学三修炼手册》 | 涵盖微积分、线性代数、概率论与数理统计。结合经济与管理中的问题，用成本函数讲边际量，用需求函数讲弹性，用资源约束讲多元函数的条件极值。 |
-| 英文综合版 | **一册收录数学一、数学二、数学三的全部考点**，包括各自特有的内容。全书按数学主题组织，共同内容统一讲解，不按考试类别分册。 |
+**数学二**　高等数学与线性代数。通过平行截面求体积、曲率圆、积分换序和矩阵变换等图解，联系几何直观与计算。第 8.1 节用秩判定向量组等价，第 8.2 节“向量空间、基与坐标”供选学。
 
-本书供学习交流、免费阅读与分享。欢迎在 [Issues](https://github.com/ModricLee/calculus-linalg-probstat-handbook/issues) 反馈疏漏，附上书内页码、例号或图号，便于核对。
+**数学三**　微积分、线性代数、概率论与数理统计。用成本曲线比较边际量与平均量，用需求弹性解释收入变化，用预算线讲条件极值。另有供需剩余、差分方程、无穷级数、无界区域上的二重积分与点估计。第 9.2 节“向量空间、基与坐标”供选学。
+
+**英文综合版**　按数学主题合并数一、数二、数三的共同及特有考点，共 22 章、157 个专题、157 道例题和 140 幅矢量图。英文版采用独立的讲解、选题和编号，篇幅较精简，与中文三册不逐页对应。
+
+### 阅读与查阅
+
+- 中文版在知识点与例题之间设置双向链接。点击知识点标题跳到首道例题，点击例号回到讲解。页眉左侧返回章首，右侧返回目录。
+- 附录将公式、适用条件和取等条件分行编排。数一表 A.17 在书内第 1,212 页（PDF 第 1,221 页），汇集 25 幅常见区域与曲面图。数二表 A.13 和数三表 A.16 各有 13 幅图，对照直角坐标切片、换序与极坐标取限。在整本 PDF 中，点击速查表里的图名可跳转至正文，单页版供打印。
+- 本书供学习交流、免费阅读与分享。如发现疏漏，欢迎在 [Issues](https://github.com/ModricLee/calculus-linalg-probstat-handbook/issues) 注明版本、书内页码及相关例号或图号。
 
 ## English
 
-*The Illustrated Handbook of Mathematics I* is a self-study guide for the Mathematics I paper of China’s postgraduate entrance examination. The Chinese edition has **20 chapters and 121 sections**, with **488 topics, 818 worked examples and 378 vector illustrations** in the main text. Of the worked examples, 147 include more than one solution.
+[**The Illustrated Mathematics Handbook**][pe] covers the combined scope of Mathematics I, II and III in **one English volume**. It includes topics specific to each syllabus as well as the material they share. Its 22 chapters contain 157 lessons, each with a worked example, and 140 vector illustrations. This concise edition has its own explanations, examples and numbering. It is not a page-by-page translation.
 
-| Chapters | Topics | A closer look |
+| Chapters | Subjects | Examples of what you will find |
 | --- | --- | --- |
-| Calculus (1–9) | Functions, limits and continuity, single-variable calculus, multivariable differentiation, ordinary differential equations, double integrals, infinite series, analytic geometry in three dimensions, multiple integrals and vector calculus | Fig. 6.7 · Why can changing the direction of the slices force us to split an integral? |
-| Linear algebra (10–12) | Determinants and matrices, vectors and linear systems, eigenvalues and quadratic forms | Fig. 11.13 · How can a unique projection correspond to infinitely many least-squares solutions? |
-| Probability and mathematical statistics (13–20) | Events and probability, univariate and multivariate distributions, moments, laws of large numbers, the central limit theorem, sampling distributions, parameter estimation and hypothesis testing | Fig. 20.1 · For a fixed rejection region, which areas under the two density curves give the probabilities of Type I and Type II errors? |
+| 1–7 | Calculus and applications | Limits, differentiation, integration, curvature, elasticity, equilibrium prices, differential and difference equations, infinite series |
+| 8–11 | Geometry, multivariable calculus and fields | Tangent planes, constrained optimization, multiple integrals, circulation, flux and the integral theorems |
+| 12–15 | Linear algebra | Matrices as transformations, changes of basis, orthogonal projections, least squares, eigenvalues and quadratic forms |
+| 16–22 | Probability and statistics | Conditional probability, distributions, moments, limit laws, sampling, estimation and hypothesis tests |
 
-**Navigation** — Click a topic heading to jump to its first worked example. Click the example number to return. The left and right page headers take you to the chapter opening and the table of contents, respectively. The PDF contains 3,853 internal links.
+Select a chapter in the contents to see its linked lesson list. Use the running head to return to that list or the main contents. The footer moves between lessons.
 
-**Appendix A** contains 17 reference tables. Table A.17 pairs 25 diagrams of common integration regions and surfaces with their equations or inequalities on a single page. On printed page 1,201 (PDF page 1,210), click a diagram title to go to the related discussion or example.
+### Chinese editions
 
-### Planned editions
+- [**Mathematics I**][p1] covers calculus through vector fields, linear algebra, probability and mathematical statistics through hypothesis testing. Its 818 worked examples include 147 with multiple solutions.
+- [**Mathematics II**][p2] focuses on calculus and linear algebra. Cross sections, curvature, changes of integration order and matrix transformations are illustrated throughout. Section 8.2 offers an optional introduction to vector spaces, bases and coordinates.
+- [**Mathematics III**][p3] combines calculus, linear algebra, probability and statistics with applications in economics and management. Topics include marginal cost, elasticity, consumer and producer surplus, constrained optimization, difference equations and point estimation. Section 9.2 covers vector spaces as optional reading.
 
-| Edition | Scope |
-| --- | --- |
-| Mathematics II · Chinese | Calculus and linear algebra. Tangent lines, areas, cross sections and geometric transformations will illustrate single-variable calculus, multivariable differentiation, double integrals, ordinary differential equations, matrices and linear systems. |
-| Mathematics III · Chinese | Calculus, linear algebra, probability and mathematical statistics, with applications in economics and management. Examples will connect cost functions to marginal cost, demand functions to elasticity, and resource limits to constrained optimization. |
-| Comprehensive English edition | **One volume covering every topic across Mathematics I, II and III**, including material unique to each syllabus. Chapters will be organized by subject, with shared topics treated once. There will be no separate English editions for individual exam papers. |
+The Chinese editions link each concept to a worked example and each example back to its explanation. Their printable charts are also available separately in the download table. The handbooks are free to read and share for study and discussion. To report an error, please [open an issue](https://github.com/ModricLee/calculus-linalg-probstat-handbook/issues) with the edition, printed page number and relevant example or figure.
 
-The handbook is free to read and share for study and discussion. To report an error, please [open an issue](https://github.com/ModricLee/calculus-linalg-probstat-handbook/issues) and include the printed page, example number or figure number.
+<a id="build"></a>
 
 ## 从源稿编译 · Building from source
 
-完整解压 `LaTeX源稿.zip`，保留 `cover.pdf` 和 `figs/`。插图已随附，无需重绘。请安装 XeLaTeX、宋体、黑体和 Times New Roman，在 `text.tex` 所在目录至少编译两遍，直至目录页码和书签稳定。
+完整解压所选版本的 ZIP，保留插图和封面文件。在 `text.tex` 所在目录使用 XeLaTeX 编译至少两遍，直至页码和书签稳定。中文版需要宋体、黑体和 Times New Roman，英文版需要 Times New Roman 和 Arial。全部矢量图已随附。
 
-Extract the entire archive, keeping `cover.pdf` and `figs/` in place. All figures are included. With XeLaTeX, SimSun, SimHei and Times New Roman installed, run the following commands in the directory containing `text.tex`. Repeat as needed until the contents and bookmarks stabilize.
+Extract the entire ZIP for your edition. All figures are included. Run XeLaTeX at least twice in the folder containing `text.tex`, repeating until page references and bookmarks stabilize. The English edition uses Times New Roman and Arial. The Chinese editions use SimSun, SimHei and Times New Roman.
 
 ```sh
 xelatex text.tex
 xelatex text.tex
 ```
 
-单独打印表 A.17 时，可运行 `xelatex table17.tex`。<br>
-To build Table A.17 as a printable one-page reference, run `xelatex table17.tex`.
+中文单页图表的独立入口依次为 `table17.tex`、`table13.tex` 和 `table16.tex`。<br>
+To build the printable charts separately, compile `table17.tex` for Mathematics I, `table13.tex` for II or `table16.tex` for III.
 
 ---
 
@@ -86,3 +91,15 @@ To build Table A.17 as a printable one-page reference, run `xelatex table17.tex`
 
 *Mofan Li · 2026 年冬 · 于武汉理工大学著*<br>
 *Mofan Li · Winter 2026 · Wuhan University of Technology*
+
+[p1]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%B8%80%E4%BF%AE%E7%82%BC%E6%89%8B%E5%86%8C.pdf
+[s1]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/LaTeX%E6%BA%90%E7%A8%BF.zip
+[a1]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%B8%80_%E9%99%84%E5%BD%95%E5%8D%95%E9%A1%B5.pdf
+[p2]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%BA%8C%E4%BF%AE%E7%82%BC%E6%89%8B%E5%86%8C.pdf
+[s2]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%BA%8CLaTeX%E6%BA%90%E7%A8%BF.zip
+[a2]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%BA%8C_%E9%99%84%E5%BD%95%E5%8D%95%E9%A1%B5.pdf
+[p3]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%B8%89%E4%BF%AE%E7%82%BC%E6%89%8B%E5%86%8C.pdf
+[s3]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%B8%89LaTeX%E6%BA%90%E7%A8%BF.zip
+[a3]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/%E6%95%B0%E5%AD%A6%E4%B8%89_%E9%99%84%E5%BD%95%E5%8D%95%E9%A1%B5.pdf
+[pe]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/The%20Illustrated%20Mathematics%20Handbook.pdf
+[se]: https://raw.githubusercontent.com/ModricLee/calculus-linalg-probstat-handbook/refs/heads/main/English-LaTeX.zip
