@@ -13,7 +13,7 @@ Three Chinese handbooks follow the Mathematics I, II and III syllabi for China�
 | 数学一 · Mathematics I | [1,222 页 · 22.3 MB][p1] | [27.2 MB][s1] | [多重积分 · A.17][a1] |
 | 数学二 · Mathematics II | [667 页 · 15.6 MB][p2] | [22.2 MB][s2] | [二重积分 · A.13][a2] |
 | 数学三 · Mathematics III | [945 页 · 18.4 MB][p3] | [24.1 MB][s3] | [二重积分 · A.16][a3] |
-| 英文综合版 · English | [183 pages · 11.4 MB][pe] | [12.2 MB][se] | — |
+| 英文综合版 · English | [1,567 pages · 23.8 MB][pe] | [19.7 MB][se] | — |
 
 若直连无法打开，也可在[仓库文件列表](https://github.com/ModricLee/calculus-linalg-probstat-handbook/tree/main)中点开所需的 PDF 或 ZIP，选择 **Download raw file**。<br>
 If a direct download fails, open the PDF or ZIP in the [repository file list](https://github.com/ModricLee/calculus-linalg-probstat-handbook/tree/main) and select **Download raw file**.
@@ -32,7 +32,9 @@ If a direct download fails, open the PDF or ZIP in the [repository file list](ht
 
 **数学三**　微积分、线性代数、概率论与数理统计。用成本曲线比较边际量与平均量，用需求弹性解释收入变化，用预算线讲条件极值。另有供需剩余、差分方程、无穷级数、无界区域上的二重积分与点估计。第 9.2 节“向量空间、基与坐标”供选学。
 
-**英文综合版**　按数学主题合并数一、数二、数三的共同及特有考点，共 22 章、157 个专题、157 道例题和 140 幅矢量图。英文版采用独立的讲解、选题和编号，篇幅较精简，与中文三册不逐页对应。
+**英文综合版**　以数学一为底本，保留 488 个知识要点、818 道例题及其解析和 378 幅正文矢量图，融入数学二、数学三的特有内容。合计 **20 章、125 节、501 个知识要点、834 道例题、385 幅正文矢量图和 18 张速查表**。序末《水调歌头》保留中文原文。
+
+新增内容按主题编入相应章节。例如，例 3.69 用同一条弦比较两种正方形截面，第 2.9 节讨论边际量与需求弹性，第 3.14 节用定积分计算经济剩余，第 5.6 节比较连续与离散的价格调整模型，第 6.5 节讨论无界区域上的二重积分。英文源稿包内的 `concordance.csv` 可按中文版别和原例号查找英文例号、书内页码与 PDF 页码。
 
 ### 阅读与查阅
 
@@ -42,16 +44,20 @@ If a direct download fails, open the PDF or ZIP in the [repository file list](ht
 
 ## English
 
-[**The Illustrated Mathematics Handbook**][pe] covers the combined scope of Mathematics I, II and III in **one English volume**. It includes topics specific to each syllabus as well as the material they share. Its 22 chapters contain 157 lessons, each with a worked example, and 140 vector illustrations. This concise edition has its own explanations, examples and numbering. It is not a page-by-page translation.
+[**The Illustrated Mathematics Handbook**][pe] follows the full text of Mathematics I. It retains all 818 worked examples and 378 figures from that edition and incorporates the additional material from Mathematics II and III. The combined volume contains **20 chapters, 125 sections, 501 topics, 834 worked examples, 385 vector figures and 18 reference tables**. The poem at the end of the preface appears in the original Chinese.
 
-| Chapters | Subjects | Examples of what you will find |
+| Chapters | Subject | Selected topics |
 | --- | --- | --- |
-| 1–7 | Calculus and applications | Limits, differentiation, integration, curvature, elasticity, equilibrium prices, differential and difference equations, infinite series |
-| 8–11 | Geometry, multivariable calculus and fields | Tangent planes, constrained optimization, multiple integrals, circulation, flux and the integral theorems |
-| 12–15 | Linear algebra | Matrices as transformations, changes of basis, orthogonal projections, least squares, eigenvalues and quadratic forms |
-| 16–22 | Probability and statistics | Conditional probability, distributions, moments, limit laws, sampling, estimation and hypothesis tests |
+| 1–3 | Functions and calculus in one variable | Limits, derivatives, marginal cost, elasticity, integration, volumes by cross sections, consumer and producer surplus |
+| 4–6 | Multivariable calculus and differential equations | Constrained optimization, ordinary differential equations, difference equations, price adjustment, double integrals over bounded and unbounded regions |
+| 7–9 | Series, geometry and vector calculus | Power and Fourier series, surfaces, triple integrals, circulation, flux and the integral theorems |
+| 10–12 | Linear algebra | Matrices as transformations, changes of basis, projections, least squares, eigenvalues and quadratic forms |
+| 13–20 | Probability and statistics | Conditional probability, distributions, moments, limit theorems, sampling, estimation and hypothesis testing |
+| Appendix A | Reference tables | Formulas and conditions, 25 diagrams of regions and surfaces in A.17, 13 diagrams of planar regions and integration bounds in A.18 |
 
-Select a chapter in the contents to see its linked lesson list. Use the running head to return to that list or the main contents. The footer moves between lessons.
+Select a topic heading to open its first worked example. Select an example number to return to the explanation. The left running head returns to the chapter opening and the right one to the contents. The diagrams in A.17 and A.18 also link to the text.
+
+To look up a problem from a Chinese edition, open `concordance.csv` in the [English source archive][se]. Filter by edition and original example number to find the English example, the printed page and the PDF page.
 
 ### Chinese editions
 
@@ -65,9 +71,9 @@ The Chinese editions link each concept to a worked example and each example back
 
 ## 从源稿编译 · Building from source
 
-完整解压所选版本的 ZIP，保留插图和封面文件。在 `text.tex` 所在目录使用 XeLaTeX 编译至少两遍，直至页码和书签稳定。中文版需要宋体、黑体和 Times New Roman，英文版需要 Times New Roman 和 Arial。全部矢量图已随附。
+完整解压所选版本的 ZIP，保留插图和封面文件。在 `text.tex` 所在目录使用 XeLaTeX 编译至少两遍，直至页码和书签稳定。中文版需要宋体、黑体和 Times New Roman，英文版需要 Times New Roman 和 Arial，序末中文词使用宋体、黑体或 Fandol 宋体、黑体。全部矢量图已随附。
 
-Extract the entire ZIP for your edition. All figures are included. Run XeLaTeX at least twice in the folder containing `text.tex`, repeating until page references and bookmarks stabilize. The English edition uses Times New Roman and Arial. The Chinese editions use SimSun, SimHei and Times New Roman.
+Extract the entire ZIP for your edition. All figures are included. Run XeLaTeX at least twice in the folder containing `text.tex`, repeating until page references and bookmarks stabilize. The English edition uses Times New Roman and Arial, with SimSun and SimHei or their Fandol equivalents for the Chinese poem. The Chinese editions use SimSun, SimHei and Times New Roman.
 
 ```sh
 xelatex text.tex
